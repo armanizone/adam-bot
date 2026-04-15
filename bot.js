@@ -1,5 +1,6 @@
 const { Telegraf, Markup } = require("telegraf");
 require("dotenv").config();
+const http = require("http");
 
 const BOT_TOKEN = process.env.BOT_TOKEN || "YOUR_BOT_TOKEN_HERE";
 if (BOT_TOKEN === "YOUR_BOT_TOKEN_HERE") {
@@ -476,3 +477,9 @@ bot
 // Graceful shutdown
 process.once("SIGINT", () => bot.stop("SIGINT"));
 process.once("SIGTERM", () => bot.stop("SIGTERM"));
+
+
+http.createServer((req, res) => {
+  res.write("Bot is running");
+  res.end();
+}).listen(process.env.PORT || 3000);
