@@ -46,7 +46,7 @@ const TEXTS = {
 
 Прошу срочно направить помощь.`,
     feedback: "Помогло ли это связаться со службой?",
-    thanks: "Спасибо за использование моих услуг. Если появятся вопросы, наберите резервный номер 8 707-788-8677.\n\nХотите узнать о жилье, законах, культуре или пообщаться с другими студентами и участвовать в мероприятиях? Присоединяйтесь к группе: https://t.me/adaptationmodule",
+    thanks: `Не получилось связаться? Позвоните по резервному номеру: 8 707 788 8677.\n\nТакже вы можете получить дополнительную помощь и информацию о жилье, законах, культуре и студенческой жизни, а также пообщаться с другими студентами и участвовать в мероприятиях - присоединяйтесь к нашему сообществу: https://t.me/adaptationmodule`,
     unknown: {
       text: "Я не понял. Пожалуйста, следуйте инструкциям.",
       button: "Начать заново",
@@ -74,7 +74,7 @@ Age: ${age}
 
 Pojalyusta, otprav'te pomosh' srochno.`,
     feedback: "Did this help you contact the service?",
-    thanks: "Thank you for using my services. If you have questions, call backup number 8 707-788-8677.\n\nWant to learn about housing, laws, culture, or chat with other students and join events? Join the group: https://t.me/adaptationmodule",
+    thanks: `Couldn't reach us? Call our backup number: 8 707 788 8677.\n\nYou can also get additional help and information regarding housing, laws, culture, and student life, as well as connect with other students and participate in events—join our community: https://t.me/adaptationmodule`,
     unknown: {
       text: "I didn't understand. Please follow the instructions.",
       button: "Start over",
@@ -102,7 +102,7 @@ Pojalyusta, otprav'te pomosh' srochno.`,
 
 Шұғыл түрде көмек жіберуіңізді сұраймын.`,
     feedback: "Бұл қызметпен байланысуға көмектесті ме?",
-    thanks: "Қызметімді пайдаланғаныңызға рахмет. Сұрақтарыңыз болса, 8 707-788-8677 резервтік нөміріне хабарласыңыз.\n\nТұрғын үй, заңдар, мәдениет туралы ақпарат алғыңыз келе ме немесе басқа студенттермен араласқыңыз және іс-шараларға қатысқыңыз келе ме? Топқа қосылыңыз: https://t.me/adaptationmodule",
+    thanks: `Байланыса алмадыңыз ба? Мына резервтік нөмірге хабарласыңыз: 8 707 788 8677.\n\nСондай-ақ, баспана, заңдар, мәдениет және студенттік өмір туралы қосымша көмек пен ақпарат алып, басқа студенттермен араласа аласыз және іс-шараларға қатыса аласыз — біздің қауымдастыққа қосылыңыз: https://t.me/adaptationmodule`,
     unknown: {
       text: "Мен түсінбедім. Нұсқауларды орындаңыз.",
       button: "Қайта бастау",
